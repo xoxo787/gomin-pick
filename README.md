@@ -66,7 +66,7 @@ node scripts/validate-data.ts --json
 1. 사람이 허용된 공개 자료와 공식 설명을 확인합니다. 전성분·기능성 정보·가격 출처의 확인 범위를 구분합니다.
 2. 관련 JSON을 수정하고 실제 확인일 `checked_at`, 짧은 근거, https 출처를 기록합니다. 가격·용량 미확인은 `null`과 해당 `unverified_fields`를 함께 기록합니다.
 3. `npm run validate-data`로 오류와 경고를 검토한 뒤 `npm test -- --maxWorkers=1`, `npm run lint`, `npm run build`를 실행합니다.
-4. 변경 내용과 출처를 PR에서 검토합니다. PR 작성·push 등 외부 전송은 사용자 승인 범위에서 진행합니다.
+4. 변경 내용과 출처를 PR에서 검토합니다.
 
 ## CI/CD
 
